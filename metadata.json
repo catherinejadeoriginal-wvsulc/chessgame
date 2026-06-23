@@ -1,0 +1,6 @@
+{
+  "name": "16-Bit Chess",
+  "description": "A 16-bit retro glass-themed chess game with support for human-to-human, offline bot, and local Gemma 3 LM Studio AI modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
